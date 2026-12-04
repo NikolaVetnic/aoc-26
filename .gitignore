@@ -1,0 +1,15 @@
+# Advent of Code: puzzle-input skal ikke deles offentlig
+input.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
