@@ -12,9 +12,13 @@ aoc-26/
 │   ├── solution.py
 │   ├── example.txt    # eksempel fra oppgaveteksten
 │   └── input.txt      # personlig puzzle-input (ikke i git)
-└── day02/
+├── day02/
+│   ├── solution.py
+│   ├── example1.txt … example6.txt
+│   └── input.txt
+└── day03/
     ├── solution.py
-    ├── example1.txt … example6.txt
+    ├── example1.txt … example17.txt
     └── input.txt
 ```
 
@@ -22,6 +26,7 @@ aoc-26/
 |-----|----------------------|
 | 01  | Dusty Shed           |
 | 02  | Fulminating Farmland |
+| 03  | Foggy Forest         |
 
 ## Kjøring
 
