@@ -20,7 +20,11 @@ aoc-26/
 │   ├── solution.py
 │   ├── example1.txt … example17.txt
 │   └── input.txt
-└── day04/
+├── day04/
+│   ├── solution.py
+│   ├── example.txt
+│   └── input.txt
+└── day05/
     ├── solution.py
     ├── example.txt
     └── input.txt
@@ -32,6 +36,7 @@ aoc-26/
 | 02  | Fulminating Farmland |
 | 03  | Foggy Forest         |
 | 04  | Perilous Pier        |
+| 05  | Rhythmic Factory     |
 
 ## Kjøring
 
