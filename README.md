@@ -24,7 +24,11 @@ aoc-26/
 │   ├── solution.py
 │   ├── example.txt
 │   └── input.txt
-└── day05/
+├── day05/
+│   ├── solution.py
+│   ├── example.txt
+│   └── input.txt
+└── day06/
     ├── solution.py
     ├── example.txt
     └── input.txt
@@ -37,6 +41,7 @@ aoc-26/
 | 03  | Foggy Forest         |
 | 04  | Perilous Pier        |
 | 05  | Rhythmic Factory     |
+| 06  | Obscured Airfield    |
 
 ## Kjøring
 
